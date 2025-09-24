@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: #000;
+    color:#fff
+}
+.header{
+    width:100%;
+    height:100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(assets/header-image.png);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+    position :relative;
+}
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between ;
+    padding:10px 0 ;
+}
+
+.logo{
+    width:150px;
+    cursor: pointer;
+
+}
+nav button{
+    border:0;
+    outline:0;
+     background:rgb(166, 1, 1);
+    color:#fff;
+    padding:7px 20px;
+    font-size: 20px;
+    border-radius: 4px;
+    margin-left:10px;
+    cursor: pointer;
+}
+.language-button{
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    border:1px solid #fff;
+    padding:7px 10px;
+}
+.language-button img{
+    width:20px;
+    margin-left:10px;   
+}
+.header-content{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-20%);
+    text-align: center;
+}
+
+.header-content h1{
+    font-size: 60px;
+    font:bold;
+    font-weight:600; 
+}
+.header-content h3{
+    font-size: 20px;
+    margin:15px 0;
+}
+.header-content p{
+    margin:40px 0;
+}
+.email-signup{
+    background:transparent;
+    border-radius: 4px;
+    display:flex;
+    align-items: center;
+    margin-top: 10px;
+    overflow: hidden;
+    border-color: #fff;
+}
+.email-signup input{
+    flex:1;
+    border:0;
+    border-color: #fff;
+    margin-left: 20px;
+    padding:10px 30px;
+    background: transparent;
+    color:#fff
+    }
+.email-signup button{
+    background:rgb(166, 1, 1);
+    border:0;
+    outline: 0;
+    color:#fff;
+    font-size: 20px;
+    cursor: pointer;
+    padding:10px 30px;
+    margin-left:20px;
+    border-radius: 4px;
+    align-items: center;
+}    
+.email-signup img{
+    width:20px;
+    margin-left:10px; 
+    margin-top: 3px;
+    align-items: center;
+}
+.card-container {
+  display: flex;
+  gap: 20px;              /* space between cards */
+  flex-wrap: wrap;        /* move to next row if no space */
+  justify-content: center; /* center the cards */
+  padding: 20px;
+}
+
+.card {
+  background: #111;        /* dark Netflix-style */
+  border-radius: 8px;
+  overflow: hidden;        /* keeps image corners rounded */
+  width: 200px;            /* fixed card width */
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05); /* hover zoom effect */
+}
+
+.card img {
+  width: 100%;             /* image fits card width */
+  height: 200px;           /* fixed height */
+  object-fit: cover;       /* crops nicely without distortion */
+}
+
+.card h3 {
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.trending{
+    margin-left: 100px;
+    margin-top:20px;
+    font-weight: 500;
+}
+.reasons{
+     margin-left: 100px;
+    margin-top:20px;
+    font-weight: 600;
+}
+.reason-container{
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding:20px;
+}
+.cards{
+    background:#185a7d89;
+    border-radius: 10px;
+    overflow: hidden;
+    width:250px;
+    min-height:350px;
+    display:flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    padding:20px;
+
+}
+
+.cards h2{
+    margin-top:10px;
+    text-align: center;
+    padding:10px;
+}
+.cards p{
+    padding:10px;
+    text-align: left;
+    margin-left:10px;
+
+}
+.cards img{
+    width:70px;
+    height:auto;
+    margin-left:160px;
+    margin-left:90px;
+}
